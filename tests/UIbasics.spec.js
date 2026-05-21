@@ -22,4 +22,6 @@ test('first playwright test', async ({ browser }) => {
   console.log (await page.title());
   await expect(page).toHaveTitle("EasyWebinar Dashboard");
 });
+test('second playwright test',async({browser})=>{})
+
 

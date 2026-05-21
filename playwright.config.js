@@ -12,7 +12,7 @@ export default defineConfig({
 
   use: {
     browserName: 'chromium',
-    headless: false, // optional (to see browser)
+    headless: true, // optional (to see browser)
   },
 });
 
